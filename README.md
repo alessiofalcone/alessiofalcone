@@ -59,23 +59,23 @@ Full Stack Developer with experience building enterprise platforms for document 
 ## 📌 Featured GitHub Projects
 
 ### 🔹 [Af_portfolio](https://github.com/alessiofalcone/Af_portfolio) `Private`
-Portfolio personale che raccoglie progetti, esperienze e competenze tecniche.
+Personal portfolio showcasing projects, experience, and technical skills.
 
 🔗 **Live:** [afportfolio.alessiofalcone5.workers.dev](https://afportfolio.alessiofalcone5.workers.dev/)
 
 
 ### 🔹 [BlackJackMastery](https://github.com/alessiofalcone/BlackJackMastery) `Private`
-Piattaforma full-stack di blackjack con multiplayer in tempo reale e funzionalità assistite da AI.
+Full-stack blackjack platform with real-time multiplayer and AI-assisted features.
 
 🔗 **Live:** [blackjackmastery.alessiofalcone5.workers.dev](https://blackjackmastery.alessiofalcone5.workers.dev/)
 
 
 ### 🔹 [BazziteEXE](https://github.com/alessiofalcone/BazziteEXE) `Private`
-Utility per l'automazione dell'avvio e l'integrazione con l'app Xbox su Windows.
+Utility for automating startup and integrating with the Xbox app on Windows.
 
 
 ### 🔹 [UNIKA-Fragoleria](https://github.com/alessiofalcone/UNIKA-Fragoleria) `Private`
-Sito showcase per un brand artigianale.
+Showcase website for an artisanal brand.
 
 🔗 **Live:** [unika-fragoleria.alessiofalcone5.workers.dev](https://unika-fragoleria.alessiofalcone5.workers.dev/)
 
